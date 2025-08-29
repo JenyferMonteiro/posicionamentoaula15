@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+     padding: 20px;
+}
+
+.titulo-exemplo{
+      text-align: center;
+
+    color: #333;
+
+    margin-bottom: 30px;
+
+    font-size: 24px;
+}
+
+.container {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.card-produto {
+
+    position: relative;
+
+    display: block;
+
+    width: 280px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease;
+
+}
+
+.card-produto:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.badge-desconto {
+
+    position: absolute;
+
+    top: 10px;
+
+    right: 10px;
+
+    background: #e74c3c;
+
+    color: white;
+
+    padding: 5px 10px;
+
+    border-radius: 15px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    z-index: 2;
+
+}
+
+.imagem-produto {
+
+    width: 100%;
+
+    height: 200px;
+
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+}
+
+.conteudo-card {
+
+    padding: 15px;
+
+}
+
+.nome-produto {
+
+    display: block;
+
+    font-size: 18px;
+
+    color: #333;
+
+    margin-bottom: 8px;
+
+}
+
+.preco-original {
+
+    display: inline;
+
+    text-decoration: line-through;
+
+    color: #999;
+
+    margin-right: 10px;
+
+}
+
+.preco-promocional {
+
+    display: inline;
+
+    color: #e74c3c;
+
+    font-weight: bold;
+
+    font-size: 20px;
+
+}
+
+.botoes {
+
+    margin-top: 15px;
+
+    text-align: center;
+
+}
+
+.botao {
+
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    margin: 0 5px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: all 0.3s ease;
+
+}
+
+.botao-comprar {
+
+    background: #27ae60;
+
+    color: white;
+
+}
+
+.botao-comprar:hover {
+
+    background: #018a3a;
+
+}
+
+.botao-favorito {
+
+    background: #ecf0f1;
+
+    color: #34495e;
+
+    border: 1px solid #bdc3c7;
+
+}
+
+.menu-fixo {
+
+    position: sticky;
+
+    top: 0;
+
+    background: #34495e;
+
+    color: white;
+
+    padding: 10px 0;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    z-index: 100;
+
+}
+
+.explicacao {
+
+            max-width: 800px;
+
+            margin: 40px auto;
+
+            background: white;
+
+            padding: 20px;
+
+            border-radius: 8px;
+
+            line-height: 1.6;
+
+        }
+
+        .explicacao h3 {
+
+            color: #2c3e50;
+
+            margin-bottom: 10px;
+
+        }
+
+        .explicacao code {
+
+            background: #f8f9fa;
+
+            padding: 2px 6px;
+
+            border-radius: 4px;
+
+            font-family: 'Courier New', monospace;
+
+        }
+
+         .conteudo-extra {
+
+            height: 800px;
+
+            background: linear-gradient(45deg, #f39c12, #e67e22);
+
+            margin: 20px auto;
+
+            max-width: 800px;
+
+            border-radius: 8px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: white;
+
+            font-size: 24px;
+
+            text-align: center;
+
+        }

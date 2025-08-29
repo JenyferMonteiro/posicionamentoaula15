@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+   <meta charset="UTF-8">
+
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Card de Produto - Exemplo CSS Display e Position</title>
+
+   <link rel="stylesheet" href="style.css">
+ 
+
+</head>
+
+<body>
+
+   <div class="menu-fixo">
+
+       Loja Online - Menu que gruda no topo (position: sticky)
+
+   </div>
+
+
+   <h1 class="titulo-exemplo">
+
+       Exemplo Prático: Display e Position em CSS
+
+   </h1>
+
+
+   <div class="container">
+
+       <div class="card-produto">
+
+           <div class="badge-desconto">-30%</div>
+
+          
+
+           <div class="imagem-produto">
+
+               📱 Smartphone Pro
+
+           </div>
+
+          
+
+           <div class="conteudo-card">
+
+               <h3 class="nome-produto">iPhone 15 Pro Max</h3>
+
+              
+
+               <span class="preco-original">R$ 1.299,00</span>
+
+               <span class="preco-promocional">R$ 899,00</span>
+
+              
+
+               <div class="botoes">
+
+                   <button class="botao botao-comprar">
+
+                       Comprar Agora
+
+                   </button>
+
+                   <button class="botao botao-favorito">
+
+                       ❤️ Favoritar
+
+                   </button>
+
+               </div>
+
+           </div>
+
+       </div>
+
+
+       <div class="card-produto">
+
+           <div class="badge-desconto">-25%</div>
+
+          
+
+           <div class="imagem-produto">
+
+               💻 Notebook Gamer
+
+           </div>
+
+          
+
+           <div class="conteudo-card">
+
+               <h3 class="nome-produto">Dell G15 Gaming</h3>
+
+               <span class="preco-original">R$ 3.999,00</span>
+
+               <span class="preco-promocional">R$ 2.999,00</span>
+
+              
+
+               <div class="botoes">
+
+                   <button class="botao botao-comprar">
+
+                       Comprar Agora
+
+                   </button>
+
+                   <button class="botao botao-favorito">
+
+                       ❤️ Favoritar
+
+                   </button>
+
+               </div>
+
+           </div>
+
+       </div>
+
+
+       <div class="card-produto">
+
+           <div class="badge-desconto">-40%</div>
+
+          
+
+           <div class="imagem-produto">
+
+               🎧 Fone Premium
+
+           </div>
+
+          
+
+           <div class="conteudo-card">
+
+               <h3 class="nome-produto">AirPods Pro 2</h3>
+
+               <span class="preco-original">R$ 599,00</span>
+
+               <span class="preco-promocional">R$ 359,00</span>
+
+              
+
+               <div class="botoes">
+
+                   <button class="botao botao-comprar" >
+
+                       Comprar Agora
+
+                   </button>
+
+                   <button class="botao botao-favorito">
+
+                       ❤️ Favoritar
+
+                   </button>
+
+               </div>
+
+           </div>
+
+       </div>
+
+   </div>
+
+
+   <div class="explicacao">
+
+       <h3>O que aprendemos neste exemplo:</h3>
+
+      
+
+       <p><strong>1. Display Types:</strong></p>
+
+       <ul>
+
+           <li><code>display: block</code> - Cards ocupam toda largura disponível</li>
+
+           <li><code>display: inline</code> - Preços ficam lado a lado</li>
+
+           <li><code>display: inline-block</code> - Botões têm tamanho definido mas ficam em linha</li>
+
+           <li><code>display: flex</code> - Container organiza cards automaticamente</li>
+
+           <li><code>display: none</code> - Notificação inicialmente invisível</li>
+
+       </ul>
+
+
+       <p><strong>2. Position Types:</strong></p>
+
+       <ul>
+
+           <li><code>position: relative</code> - Card serve de referência para badge</li>
+
+           <li><code>position: absolute</code> - Badge "flutua" sobre o card</li>
+
+           <li><code>position: fixed</code> - Notificação fixa na tela</li>
+
+           <li><code>position: sticky</code> - Menu gruda no topo ao rolar</li>
+
+       </ul>
+
+
+       <p><strong>3. Propriedades auxiliares:</strong></p>
+
+       <ul>
+
+           <li><code>z-index</code> - Controla sobreposição de elementos</li>
+
+           <li><code>top, right, bottom, left</code> - Posicionamento preciso</li>
+
+       </ul>
+
+   </div>
+
+
+   <div class="conteudo-extra">
+
+       <div>
+
+           <p>Role a página para ver o menu sticky funcionando!</p>
+
+           <p>Este conteúdo é apenas para demonstrar o scroll.</p>
+
+       </div>
+
+   </div>
+
+</body>
+
+</html>
